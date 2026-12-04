@@ -53,7 +53,7 @@ console.log(`Current year: ${currentYear}`);
 
 // 11.Number of followers on a social media platform: 1,000,000
 
-let noOfFollowers : number = 1000000;
+let noOfFollowers : string = "1,000,000";
 console.log(`Number of followers on a social media platform: ${noOfFollowers}`);
 
 // 12.Rating of a movie: 7.5
