@@ -1,0 +1,72 @@
+//Syntax to store the data in Javascript
+//Syntax : Declaration Variable = Data;
+
+// Operators : Operators are all about a set of special character used in a Javascript program to perform different types of operation
+
+//Based on the nature of the operation that we are going to perform, we can divide these operators into five different categories.
+
+// 1. Arithmetic operators => Special character used in mathematical operations
+// 2. Assignemnt operators => Special character used to assign a value to the variable
+// 3. Comparison operators => Special character used to compare two different values
+// 4. Logial operators => Special characters used to build logic by combining more than one condition together
+// 5. Ternary operator =>  The ternary operator is a special character used to perform  a conditional operation. It's a shorthand for an if-else conditional statement.
+
+// 1. Arithmetic operators => Special character used in mathematical operations
+console.log('*********1.Arithmetic Operators*********')
+
+//+ (Addition)
+//- (Substraction)
+//* (Multiplication)
+/// (Division)
+//% (Modulus or remainder)
+//++ (Increment Operator to increase the value by one)
+//-- (Decrement operator to decrease the value by one)
+
+console.log(10 % 3); //remainder is 1
+
+let a = 10;
+let b = 20;
+
+//a++ ; post-increment => Post execution of the current line, increase the value.
+//++b; pre-increment => Before execution of the current line, increase the value.
+
+console.log(a++);
+console.log(a);
+console.log(++b);
+
+let c = 30;
+let d = 40;
+console.log(c--);
+console.log(c);
+console.log(--d);
+
+//2. Assignment operators = > Special characters used to assign a value to the variable
+console.log('*********2. Assignment Operators*********');
+//=
+//+=
+//-=
+//*=
+///=
+//%=
+
+let i = 10;
+console.log(i); //10
+
+i += 5; // i = i+5; i = 15;
+console.log(i);
+
+i -=10 // i=i-10; i =15-10; i = 5;
+console.log(i);
+
+i *= 10;
+console.log(i); //50
+
+i /= 5; //i = i/5; i = 50/5; i = 10;
+console.log(i);
+
+i %=2;
+console.log(i); //0
+
+//3. Comparison operators => Special character used to compare two different values
+
+// == (Loose)
