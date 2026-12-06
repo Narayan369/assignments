@@ -69,4 +69,44 @@ console.log(i); //0
 
 //3. Comparison operators => Special character used to compare two different values
 
-// == (Loose)
+// == (Loose Equality) => It will compare only data without comparing the data type.
+// === (String Equality) => It will compare both data as well as data types together.
+// > 
+// <
+// >=
+//<=
+//!=
+//!==
+
+let x = 10; //(number)
+let y = "10"; //(String) //When we are going to write any valu inside the quotes, it will be treated as a string or value.
+let z = 10;
+
+console.log(x==y);  //true
+console.log(x===y); //false
+
+
+//4. Logical operators => special characters used to build logic by combining more than one condition together
+
+// && => Logical AND => It will return true only if all conditions are true.
+// || => Logical OR => It will retruen true if at least one condition is true.
+// ! => Logical NOT => It will return the opposition result.
+
+let p = 10;
+let q = 20;
+let r = 20;
+
+console.log(p < q && q > r); // true and false = false
+console.log(p < q || q > r); // true or false  = true
+console.log(!(p < q && q > r));  // NOT (true AND false) = NOT (false) = true
+
+// 5. Ternary operator =>  The ternary operator is a special character used to perform a conditional operation.
+
+// ?
+
+// syntax : let output = (condition) ? value-if-true : value-if-false ;
+
+let age = 17;
+
+let result = (age >= 18) ? "Eligible" : "Not Eligible";
+console.log(result);
